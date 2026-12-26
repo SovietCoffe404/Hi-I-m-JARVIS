@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.db
+jarvis_config.json
+jarvis_config.json.tmp
+modelos/
+build/
+dist/
+*.spec
+.venv/
+venv/

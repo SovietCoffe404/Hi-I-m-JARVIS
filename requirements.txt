@@ -1,0 +1,25 @@
+# Motor de modelos integrado (llama.cpp). Versión para CPU:
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python>=0.3.38
+jinja2
+PySide6
+requests
+numpy
+sounddevice
+openai-whisper
+edge-tts>=7.3.1
+keyring
+psutil
+pypdf
+ddgs
+beautifulsoup4
+pyperclip
+opencv-python
+torch
+diffusers
+transformers
+accelerate
+safetensors
+huggingface_hub
+anthropic
+openai
