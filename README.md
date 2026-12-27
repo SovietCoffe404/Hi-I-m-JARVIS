@@ -20,7 +20,7 @@ Asistente personal de escritorio en español, inspirado en el de Tony Stark. Los
 | Sistema | Estado |
 |---|---|
 | Windows 10/11 | Principal |
-| Linux Mint 21/22, Ubuntu | Experimental; oficial al cerrar la Fase 3 |
+| Linux Mint 21/22, Ubuntu | Experimental y en pausa; se retoma al cerrar la Fase 4 |
 
 Versión actual: **2.0.2**, la primera pública. Lo que viene está en [docs/PLAN.md](docs/PLAN.md) y los cambios en [CHANGELOG.md](CHANGELOG.md).
 
@@ -65,7 +65,7 @@ Los archivos también se arrastran a la ventana o se pegan con Ctrl+V (incluidas
 
 ## Linux Mint / Ubuntu (experimental)
 
-Funciona, pero puede tener fallas. La compatibilidad oficial llegará al cerrar la Fase 3 (voz).
+Funciona, pero puede tener fallas. No recibirá mejoras hasta cerrar la Fase 4, cuando se trabajará la compatibilidad oficial.
 
 ```bash
 bash instalar_linux.sh            # CPU

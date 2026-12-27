@@ -41,14 +41,6 @@ CC BY-NC-SA 4.0 (no comercial). Si falla, se entrena uno propio en español o se
 
 **Listo cuando:** se pueden hacer 5 preguntas seguidas solo con la voz.
 
-### 3.4 Linux oficial
-En una PC real con Mint 22, y Mint 21 si es posible:
-- [ ] Instalación limpia y descarga de modelos
-- [ ] Chat con y sin internet, permisos y archivos
-- [ ] Micrófono, voces y «Oye JARVIS»
-- [ ] Recordatorios que sobrevivan a un reinicio
-- [ ] GPU con `--vulkan`
-
 ## Por decidir
 - Qué voz de Fish Audio usar. Debe ser una de su biblioteca o una propia; no se clona a una persona sin su permiso.
 - Modelo de Fish: el gratuito para empezar o uno de pago.

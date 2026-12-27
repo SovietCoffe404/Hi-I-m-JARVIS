@@ -21,11 +21,19 @@ DST = os.path.join(tempfile.mkdtemp(), "jarvis")
 shutil.copytree(SRC, DST, ignore=shutil.ignore_patterns(
     ".git", ".venv", "venv", "modelos", "build", "dist", "*.db", "jarvis_config.json*", "__pycache__"))
 HOME = tempfile.mkdtemp()
-os.environ["HOME"] = HOME
+os.environ["HOME"] = os.environ["USERPROFILE"] = HOME
+os.environ["APPDATA"] = os.environ["LOCALAPPDATA"] = os.path.join(HOME, "AppData")
 for d in ("Desktop", "Documents", "Downloads", "Pictures"):
     os.makedirs(os.path.join(HOME, d))
 sys.path.insert(0, DST)
 os.chdir(DST)
+
+# En Windows, el Escritorio y las demás carpetas se piden al sistema: aquí deben ser siempre las temporales
+import core.app_paths
+core.app_paths._known_folder = lambda guid: None
+FOLDERS = core.app_paths.user_folders()
+if any(not os.path.abspath(p).startswith(os.path.abspath(HOME)) for p in FOLDERS.values()):
+    sys.exit(f"Prueba detenida para no tocar tus carpetas reales: {FOLDERS}")
 
 for name in ["whisper", "sounddevice", "edge_tts", "torch", "diffusers", "anthropic", "openai",
              "ddgs", "duckduckgo_search", "pyperclip", "pypdf", "bs4", "huggingface_hub"]:
